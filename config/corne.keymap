@@ -159,7 +159,7 @@
         default_layer {
             bindings = <
 &mt GRAVE ESCAPE  &kp Q           &kp W             &kp E           &kp R            &mt LG(SPACE) T  &kp Y      &kp U                   &kp I            &kp O              &kp P              &kp LBKT
-&to 4             &mt LEFT_WIN A  &mt LEFT_SHIFT S  &mt LEFT_ALT D  &mt LCTRL F      &kp G            &kp H      &mt RCTRL J             &mt RIGHT_ALT K  &mt L RIGHT_SHIFT  &mt LEFT_GUI SEMI  &kp SINGLE_QUOTE
+&to 4             &mt LEFT_WIN A  &mt LEFT_SHIFT S  &mt LEFT_ALT D  &mt LCTRL F      &kp G            &kp H      &mt RCTRL J             &mt RIGHT_ALT K  &mt RIGHT_SHIFT L  &mt LEFT_GUI SEMI  &kp SINGLE_QUOTE
 &kp LCTRL         &kp Z           &kp X             &kp C           &kp V            &kp B            &kp N      &kp M                   &kp COMMA        &kp DOT            &kp FSLH           &mt RALT BSLH
                                                     &lt 1 LEFT_WIN  &mt LSHFT SPACE  &lt 2 RET        &lt 2 TAB  &mt LEFT_ALT BACKSPACE  &lt 1 DEL
             >;
