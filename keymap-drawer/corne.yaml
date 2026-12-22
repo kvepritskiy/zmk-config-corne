@@ -1,32 +1,32 @@
 layout: {zmk_keyboard: corne}
 layers:
-  BASE:
-  - ''
+  default:
+  - {t: ESCAPE, h: '`'}
   - Q
   - W
   - E
   - R
-  - T
-  - Z
+  - {t: T, h: Gui+SPACE}
+  - Y
   - U
   - I
   - O
   - P
-  - ''
-  - ''
-  - {t: A, h: LCTRL}
-  - {t: S, h: LALT}
-  - {t: D, h: LGUI}
-  - {t: F, h: LSHFT}
-  - {t: G, h: TAB}
-  - {t: H, h: RCTRL}
-  - {t: J, h: RSHFT}
-  - {t: K, h: RGUI}
-  - {t: L, h: RALT}
-  - {t: ;, h: RCTRL}
-  - ''
-  - ''
-  - Y
+  - '['
+  - {t: mouse, h: toggle}
+  - {t: A, h: LEFT WIN}
+  - {t: S, h: LEFT SHIFT}
+  - {t: D, h: LEFT ALT}
+  - {t: F, h: LCTRL}
+  - G
+  - H
+  - {t: J, h: RCTRL}
+  - {t: K, h: RIGHT ALT}
+  - {t: RIGHT SHIFT, h: L}
+  - {t: ;, h: LEFT GUI}
+  - ''''
+  - LCTRL
+  - Z
   - X
   - C
   - V
@@ -36,130 +36,217 @@ layers:
   - ','
   - .
   - /
-  - ''
-  - ESCAPE
-  - SYMBOLS
-  - SPACE
-  - ENTER
-  - NAV
-  - BACKSPACE
-  SYMBOLS:
-  - {t: ▽, type: trans}
+  - {t: \, h: RALT}
+  - {t: LEFT WIN, h: raise}
+  - {t: SPACE, h: LSHFT}
+  - {t: RET, h: lower}
+  - {t: TAB, h: lower}
+  - {t: BACKSPACE, h: LEFT ALT}
+  - {t: DEL, h: raise}
+  raise:
+  - LGUI
+  - {t: PAGE UP, h: HOME}
+  - UP ARROW
+  - {t: PAGE DOWN, h: END}
+  - KP NUMLOCK
+  - '0'
   - '1'
   - '2'
   - '3'
+  - +
+  - '-'
+  - '='
+  - {t: ▽, type: trans}
+  - LEFT
+  - DOWN ARROW
+  - RIGHT
+  - CAPSLOCK
+  - ','
   - '4'
   - '5'
   - '6'
+  - '*'
+  - KP DIVIDE
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - INS
+  - .
   - '7'
   - '8'
   - '9'
-  - '0'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Sft+]
-  - AltGr+2
-  - AltGr+3
-  - \
-  - Sft+5
-  - '='
-  - Sft+6
-  - Sft+3
-  - Sft+8
-  - Sft+9
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Sft+=
-  - AltGr+=
-  - AltGr+7
-  - Sft+0
-  - Sft+1
-  - AltGr+[
-  - AltGr+]
-  - AltGr+'
-  - AltGr+\
-  - AltGr+NUBS
-  - {t: ▽, type: trans}
-  - ESC
-  - {t: LSHFT, type: held}
-  - ''''
-  - RCTRL
-  - '['
-  - {t: ▽, type: trans}
-  NAV:
-  - {t: ▽, type: trans}
-  - '&studio_unlock'
-  - Gui+AltGr+5
-  - Sft+TAB
-  - TAB
-  - Gui+AltGr+6
-  - Alt+LEFT
-  - Alt+DOWN
-  - Alt+UP
-  - Alt+RIGHT
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Sft+LSHFT
-  - {t: ▽, type: trans}
-  - SCROLL DOWN
-  - SCROLL UP
-  - BT CLR
-  - {t: ▽, type: trans}
-  - LEFT
-  - DOWN
-  - UP
-  - RIGHT
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&studio_unlock'
-  - HOME
-  - PG DN
-  - PG UP
-  - END
-  - {t: ▽, type: trans}
-  - Gui+LEFT
-  - Gui+DOWN
-  - Gui+UP
-  - Gui+RIGHT
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Ctl+Gui+SPACE
+  - KP DOT
+  - ''
+  - RALT
   - {type: held}
   - {t: ▽, type: trans}
-  EXT:
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  lower:
+  - LGUI
+  - ''
   - F1
   - F2
   - F3
   - F4
+  - '!'
+  - {t: Sft+2, h: '&ru_at'}
+  - {t: Sft+3, h: '&ru_number'}
+  - (
+  - )
+  - ']'
+  - {t: ▽, type: trans}
+  - ''
   - F5
   - F6
   - F7
   - F8
+  - {t: Sft+$, h: '&ru_dollar'}
+  - '%'
+  - {t: Sft+6, h: '&ru_carret'}
+  - '['
+  - ']'
+  - {t: '-', h: RCTRL}
+  - {t: ▽, type: trans}
+  - ''
   - F9
   - F10
-  - ''
-  - ''
-  - PREV
-  - NEXT
-  - MUTE
-  - VOL DN
-  - VOL UP
-  - BRIGHTNESS DEC
-  - BRIGHTNESS INC
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - F11
   - F12
+  - {t: Sft+7, h: '&ru_amp'}
+  - '*'
+  - _
+  - '{'
+  - '}'
+  - RALT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  adjust:
+  - '&sys_reset'
+  - '&studio_unlock'
+  - ''
+  - ''
+  - ''
+  - PRINTSCREEN
+  - VOLUME DOWN
+  - MUTE
+  - VOLUME UP
+  - ''
+  - '&studio_unlock'
+  - '&sys_reset'
+  - BT CLR
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
   - {t: BT, h: '3'}
   - {t: BT, h: '4'}
+  - PREV
+  - PLAY PAUSE
+  - NEXT
+  - ''
+  - ''
+  - ''
+  - '&bootloader'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '&bootloader'
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  mouse:
+  - {t: ▽, type: trans}
+  - ''
+  - '&mkp MB1'
+  - '&mmv MOVE_UP'
+  - '&mkp MB2'
+  - {t: default, h: toggle}
+  - {t: default, h: toggle}
+  - '&mkp MB1'
+  - '&mmv MOVE_UP'
+  - '&mkp MB2'
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - '&mmv MOVE_LEFT'
+  - '&mmv MOVE_DOWN'
+  - '&mmv MOVE_RIGHT'
+  - ''
+  - ''
+  - '&mmv MOVE_LEFT'
+  - '&mmv MOVE_DOWN'
+  - '&mmv MOVE_RIGHT'
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ENTER, h: scroll}
+  - {t: TAB, h: scroll}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  scroll:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mkp MB4'
+  - '&msc SCRL_UP'
+  - '&mkp MB5'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mkp MB4'
+  - '&msc SCRL_UP'
+  - '&mkp MB5'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&msc SCRL_LEFT'
+  - '&msc SCRL_DOWN'
+  - '&msc SCRL_RIGHT'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&msc SCRL_LEFT'
+  - '&msc SCRL_DOWN'
+  - '&msc SCRL_RIGHT'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&pwd'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -170,14 +257,9 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
 combos:
-- p: [0, 38, 5]
-  k: BT CLR
-- p: [29, 28]
-  k: SPACE
-- p: [17, 16]
-  k: ENTER
-- p: [5, 6]
-  k: CLCK
+- p: [18, 7, 8]
+  k: {t: mouse, h: toggle}
+- p: [17, 4, 3]
+  k: {t: mouse, h: toggle}
